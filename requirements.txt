@@ -1,0 +1,2 @@
+# Instalado pelo install.sh no .venv do projeto. GTK 4 / PyGObject vêm do sistema.
+tinytuya>=1.13
